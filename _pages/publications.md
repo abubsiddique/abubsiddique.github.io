@@ -7,7 +7,7 @@ author_profile: true
 
 ## Working Papers
 
-1.  [**History-Dependent Discrimination: When Statistical Discrimination Outlives Its Statistical Basis**] (with Sebastian Goerg, Michael Vlassopoulos, and Yves Zenou).<br>
+1.  [**History-Dependent Discrimination: When Statistical Discrimination Outlives Its Statistical Basis**](https://drive.google.com/file/d/1-MjoQskfSnw9euMgMkhm3uXe3DPgJKCE/view?usp=sharing) (with Sebastian Goerg, Michael Vlassopoulos, and Yves Zenou).<br>
    *In submission.*
    
 3.  [**What Do Others Think? Norm Beliefs and Women’s Work in Pakistan**](https://drive.google.com/file/d/1OyfbrqehKPj9ZKIwmpJ2zyj70Yx1ZDTi/view) (with Hira Kaleem, Anri Sakakibara, and Waqar Wadho).<br>
